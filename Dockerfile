@@ -3,7 +3,7 @@
 #
 #   docker build --secret id=nessus_code,env=NESSUS_ACTIVATION_CODE -t iron-nessus .
 #
-FROM debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
+FROM debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
 
 # The Tenable download to fetch. Their download IDs pin both the version and the
 # distribution, so this changes when either does.
